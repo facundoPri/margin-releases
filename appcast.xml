@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Margin</title>
+        <item>
+            <title>0.4.0-beta.1</title>
+            <pubDate>Sun, 13 Dec 2026 02:30:23 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>40001</sparkle:version>
+            <sparkle:shortVersionString>0.4.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Margin 0.4.0 beta 1
+
+- **Check for Updates…** in the Margin menu bar menu. Margin looks for a new version only when you choose it: nothing is checked, downloaded or sent at launch or in the background.
+- Updates are signed. Margin installs only an update whose signature matches its key, then relaunches with your notes and settings as they were.
+]]></description>
+            <enclosure url="https://github.com/facundoPri/margin-releases/releases/download/v0.4.0-beta.1/Margin-0.4.0-beta.1-macos-arm64.zip" length="8464531" type="application/octet-stream" sparkle:edSignature="dJOUdjVfzZKCEwW80jclTM2P5BXxINKSJaSCX6h5Zs8prgrGpmRb/6ASFbjJ6fI9EJdOav/DHlj4fF8sDROEAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: FHMzuZldSyyRmU+Ld4U0o4LK6UzK1v/13eMOz88BFerdrfsW5JWNU5PiZ4ao3wPUbonBRZWDpGssBjvvktEDCw==
+length: 1651
+-->
