@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://margin.facundo-prieto321.workers.dev/apple-touch-icon.png" width="96" height="96" alt="">
+  <img src="https://margin.apps.facundopri.com/apple-touch-icon.png" width="96" height="96" alt="">
 </p>
 
 <h1 align="center">Margin</h1>
@@ -8,7 +8,7 @@
   A floating notes scratchpad for macOS that does the math in the margin.<br>
   <a href="https://github.com/facundoPri/margin-releases/releases/latest"><strong>Download the latest release</strong></a>
   ·
-  <a href="https://margin.facundo-prieto321.workers.dev">Website</a>
+  <a href="https://margin.apps.facundopri.com">Website</a>
 </p>
 
 Press ⌃⌘N anywhere, even over a full-screen app, and Margin appears. Write markdown notes; when a line is a calculation, its answer appears in the margin: `20% of 1,250`, `5 km in miles`, `100 USD in EUR`, `rent * 12`. Press Esc and Margin is gone.
