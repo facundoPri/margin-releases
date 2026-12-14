@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Margin</title>
         <item>
+            <title>0.4.2</title>
+            <pubDate>Mon, 14 Dec 2026 21:32:33 +0000</pubDate>
+            <sparkle:version>40299</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Margin 0.4.2
+
+- **New green app icon.** Margin now matches the green icon on the website. A simplified drawing keeps the text, margin line and result clear at 16 and 32 pixels.
+]]></description>
+            <enclosure url="https://github.com/facundoPri/margin-releases/releases/download/v0.4.2/Margin-0.4.2-macos-arm64.zip" length="9191557" type="application/octet-stream" sparkle:edSignature="1t4+4DbXpyg5Fc8IMgV40Tf/UsBN2iK7O039i052gUHxOu1IdKFDLxUB0H2/u+xiRjcGSapKV9rxU3e+/voYCA=="/>
+        </item>
+        <item>
             <title>0.4.1</title>
             <pubDate>Mon, 14 Dec 2026 17:04:44 +0000</pubDate>
             <sparkle:version>40199</sparkle:version>
@@ -56,6 +69,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: xDtkj7JZIU9p6IHZvUXSq8jkRzvqnFckMH/pUwq/RbWjg8nM2OZRnhQuoOcPi6BVjbesGHaO0KB25RvpQChPBg==
-length: 4742
+edSignature: bayDj51F8soCsliG29ZOKrt+l5V9R7qzwXK9RIrEaFgeWkJmEH3P8TfCZlggTgDlZsvaMWhO0chjQkfzTRnVCw==
+length: 5703
 -->
