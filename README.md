@@ -9,11 +9,13 @@
   <a href="https://github.com/facundoPri/margin-releases/releases/latest"><strong>Download the latest release</strong></a>
   ·
   <a href="https://margin.apps.facundopri.com">Website</a>
+  ·
+  <a href="https://github.com/facundoPri/margin">Source code</a>
 </p>
 
 Press ⌃⌘N anywhere, even over a full-screen app, and Margin appears. Write markdown notes; when a line is a calculation, its answer appears in the margin: `20% of 1,250`, `5 km in miles`, `100 USD in EUR`, `rent * 12`. Press Esc and Margin is gone.
 
-Margin is free. It needs an Apple Silicon Mac with macOS 13 or later.
+Margin is free and open source under the MIT license; the code and the issue tracker are in [facundoPri/margin](https://github.com/facundoPri/margin). It needs an Apple Silicon Mac with macOS 13 or later.
 
 ## Install
 1. Download `Margin-<version>-macos-arm64.zip` from the [latest release](https://github.com/facundoPri/margin-releases/releases/latest).
