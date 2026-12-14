@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Margin</title>
         <item>
+            <title>0.4.0-beta.4</title>
+            <pubDate>Mon, 14 Dec 2026 05:14:10 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>40004</sparkle:version>
+            <sparkle:shortVersionString>0.4.0-beta.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Margin 0.4.0 beta 4
+
+- **Fit to Content**: choose Enable Fit to Content in ⌘K (or press ⇧⌘/) and the window fits your note, then follows your edits. Resizing the height by hand turns it off. There is no floating button.
+- ⌘P is as tall as its list, so a short list no longer leaves an empty panel.
+- ⌘K, ⌘P, the formatting menus and Settings open as panels beside the note, so they can extend past a small window and stay on screen.
+- The note shows only the close button, and the editor uses the whole window.
+- Themes: Appearance can follow macOS (System), or stay Light or Dark, with one theme for each and your choice of the theme's accent color or the macOS accent. Your current look is kept until you choose System.
+]]></description>
+            <enclosure url="https://github.com/facundoPri/margin-releases/releases/download/v0.4.0-beta.4/Margin-0.4.0-beta.4-macos-arm64.zip" length="8526547" type="application/octet-stream" sparkle:edSignature="uTMhKGkJg3FOd6Kd6wZSF2aaHOStAwzBtfPtqQjD9PcoKfzxkF3jKN1hX+Zq9dOWSmzVz/I14waG5zE9rPyTBQ=="/>
+        </item>
+        <item>
             <title>0.4.0-beta.3</title>
             <pubDate>Sun, 13 Dec 2026 02:52:59 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -34,24 +52,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/facundoPri/margin-releases/releases/download/v0.4.0-beta.2/Margin-0.4.0-beta.2-macos-arm64.zip" length="8464323" type="application/octet-stream" sparkle:edSignature="AnVC0tJ0MDDJ1kZqxxl5DS52EsZLZqgGiFCx2CZdhBHWaP59l+/Ar+xZlAzHoxAio+20BRjBZViD9LxoZ1MzAg=="/>
         </item>
-        <item>
-            <title>0.4.0-beta.1</title>
-            <pubDate>Sun, 13 Dec 2026 02:30:23 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>40001</sparkle:version>
-            <sparkle:shortVersionString>0.4.0-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Margin 0.4.0 beta 1
-
-- **Check for Updates…** in the Margin menu bar menu. Margin looks for a new version only when you choose it: nothing is checked, downloaded or sent at launch or in the background.
-- Updates are signed. Margin installs only an update whose signature matches its key, then relaunches with your notes and settings as they were.
-]]></description>
-            <enclosure url="https://github.com/facundoPri/margin-releases/releases/download/v0.4.0-beta.1/Margin-0.4.0-beta.1-macos-arm64.zip" length="8464531" type="application/octet-stream" sparkle:edSignature="dJOUdjVfzZKCEwW80jclTM2P5BXxINKSJaSCX6h5Zs8prgrGpmRb/6ASFbjJ6fI9EJdOav/DHlj4fF8sDROEAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: MRxv4VznCjan1b7+OnSWGz9Dycwv4lZ6cuZir0L6PDQ10jcOpOX9TWI+pz5PlzuzRwL664EdnJwBnf39tY/DCg==
-length: 3826
+edSignature: UQ9Yj/cNxL9R1OXJB5RLOpgoevq465y6K+zk9L0FxOH7Lp+NscaTVhe6n/tl53lBmWmOT9Yv5bpbH7DFmomLCQ==
+length: 4211
 -->
